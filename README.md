@@ -49,8 +49,8 @@ Astrophysics • Church • NBA analytics (Giannis, Luka, Jokic, Wemby)
 
 ## 📫 Connect  
 **Email:** njphilip21223@gmail.com  
-**LinkedIn:** *Send your link and I’ll add it*  
-**Portfolio:** *Optional*
+**LinkedIn:** https://www.linkedin.com/in/njp98/
+**Portfolio:**
 
 </td>
 
